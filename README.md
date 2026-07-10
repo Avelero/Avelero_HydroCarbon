@@ -2,7 +2,7 @@
 
 [![Python Version](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![C Standard](https://img.shields.io/badge/C-C11-green.svg)](https://en.wikipedia.org/wiki/C11_(C_standard_revision))
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
 [![Git LFS](https://img.shields.io/badge/Git%20LFS-enabled-orange.svg)](https://git-lfs.github.com/)
 
 An end-to-end pipeline for generating synthetic fashion product data and predicting environmental footprints using machine learning. This project addresses a critical gap in sustainability research: **the absence of large-scale, publicly available life cycle assessment (LCA) datasets for fashion products**. By combining LLM-generated synthetic data with physics-based footprint calculations, we create a robust training dataset for ML models that can predict carbon and water footprints even when product information is incomplete.
@@ -32,7 +32,7 @@ An end-to-end pipeline for generating synthetic fashion product data and predict
 
 **Meta:**
 - [Citation](#citation) — How to cite this work
-- [License](#license) — MIT + third-party data licenses
+- [License](#license) — PolyForm Noncommercial 1.0.0 + third-party data licenses
 - [Acknowledgments](#acknowledgments) — Data sources and contributors
 
 ---
@@ -1119,7 +1119,7 @@ If you use this dataset or code in your research, please cite:
   author = {Moussa Ouallaf (Avelero BV.)},
   title = {Avelero Carbon Footprint HydroCarbo Calculator},
   year = {2025},
-  url = {https://github.com/Avelero/Avelero_HydroCarbo},
+  url = {https://github.com/Avelero/Avelero_HydroCarbon},
   version = {1.0}
 }
 ```
@@ -1127,11 +1127,17 @@ If you use this dataset or code in your research, please cite:
 ---
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Avelero HydroCarbon is **source-available**, licensed under the [PolyForm Noncommercial License 1.0.0](./LICENSE) — **not** an OSI open-source license.
+
+- **You may** use, modify, fork, and share it freely for any **noncommercial** purpose, as long as you keep the copyright and `Required Notice:` lines (see [`NOTICE`](./NOTICE)) and credit *"Avelero HydroCarbon by Avelero"*.
+- **You may not** sell it, bundle it into a paid product, or run it as a paid/hosted service **without a commercial license**.
+
+Copyright (c) 2026 Avelero. Commercial licensing enquiries: via https://avelero.com.
 
 ### Third-Party Data Licenses
 
-While the code and synthetic product data are open source under MIT, this project uses reference data from various sources. Please respect their respective licenses:
+In addition to the project license above, this project uses reference data from various sources. Please respect their respective licenses:
 
 | Data Source | License / Terms | Usage |
 |-------------|-----------------|-------|
